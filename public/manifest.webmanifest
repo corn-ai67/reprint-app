@@ -1,7 +1,7 @@
 {
-  "name": "RePrint Reverse Vending & 3D Print",
+  "name": "RePrint — Bottle-to-3D-Print",
   "short_name": "RePrint",
-  "description": "Interactive X-Ray Hardware Blueprint and Mobile Companion for RePrint Reverse Vending Machine",
+  "description": "Deposit PET bottles, earn rPET points, order 3D prints, and unlock smart pickup lockers.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "any",

@@ -66,7 +66,7 @@ export default function PhoneFrame({ children }) {
     return (
       <div
         id="phone-screen"
-        className="relative h-[85dvh] w-full max-w-[420px] overflow-hidden rounded-3xl bg-ink-950 border border-white/10 shadow-2xl [container-type:inline-size]"
+        className="relative h-[100dvh] w-full overflow-hidden bg-ink-950 [container-type:inline-size]"
       >
         {children}
       </div>
