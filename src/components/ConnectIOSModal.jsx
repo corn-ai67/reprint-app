@@ -54,7 +54,7 @@ export default function ConnectIOSModal({ isOpen, onClose }) {
                 </span>
               </h3>
               <p className="text-xs text-mist-300">
-                Instant wireless connection over local Wi-Fi
+                {isLocalhost ? 'Instant wireless connection over local Wi-Fi' : 'Scan to launch the live app directly on your phone'}
               </p>
             </div>
           </div>
@@ -110,7 +110,7 @@ export default function ConnectIOSModal({ isOpen, onClose }) {
                   <span className="grid size-5 place-items-center rounded-full bg-volt/20 text-volt text-[10px] font-bold shrink-0 mt-0.5">
                     1
                   </span>
-                  <span>Connect your iPhone / iPad to the same Wi-Fi.</span>
+                  <span>{isLocalhost ? 'Connect your iPhone / iPad to the same Wi-Fi.' : 'Make sure your phone has an internet connection.'}</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <span className="grid size-5 place-items-center rounded-full bg-volt/20 text-volt text-[10px] font-bold shrink-0 mt-0.5">
@@ -180,7 +180,7 @@ export default function ConnectIOSModal({ isOpen, onClose }) {
         <div className="flex items-center justify-between border-t border-white/10 pt-3 text-[11px] font-mono text-mist-400">
           <div className="flex items-center gap-1.5">
             <Wifi className="size-3.5 text-eco" />
-            <span>LAN: 192.168.1.37:5173</span>
+            <span>{isLocalhost ? `LAN: ${targetIp}:${port}` : 'Live HTTPS · GitHub Pages'}</span>
           </div>
           <button
             onClick={onClose}

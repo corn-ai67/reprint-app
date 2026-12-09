@@ -61,12 +61,12 @@ export default function PhoneFrame({ children }) {
   const outerW = SCREEN_W + BEZEL * 2
   const outerH = SCREEN_H + BEZEL * 2
 
-  // On real phone screens, render full-bleed native container without redundant bezel
+  // On real phone screens, render sleek rounded container so presentation below remains accessible
   if (isMobileScreen) {
     return (
       <div
         id="phone-screen"
-        className="relative h-[100dvh] w-full overflow-hidden bg-ink-950 [container-type:inline-size]"
+        className="relative h-[82dvh] w-full max-w-[420px] overflow-hidden rounded-3xl border border-white/10 bg-ink-950 shadow-2xl [container-type:inline-size]"
       >
         {children}
       </div>
