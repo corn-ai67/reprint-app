@@ -40,7 +40,7 @@ export default function KiosksScreen() {
       <header className="flex items-center justify-between pt-1">
         <div>
           <p className="text-[12px] font-medium text-mist-400">IoT Network Grid · Bangkok</p>
-          <h1 className="font-display text-[22px] font-semibold text-white">RVM Kiosk Finder</h1>
+          <h1 className="font-display text-[22px] font-semibold text-white">SUPER RECYCLE FINDER</h1>
         </div>
         <div className="flex gap-1 rounded-xl border border-white/[0.08] bg-ink-850 p-1">
           <button

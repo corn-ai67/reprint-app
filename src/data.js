@@ -139,7 +139,7 @@ const p = (state, progress = 0, job = null, extra = {}) => ({ state, progress, j
 export const INITIAL_KIOSKS = [
   {
     id: 'k04',
-    code: 'Kiosk #04',
+    code: 'Machine #04',
     name: 'Siam Square Station',
     address: 'BTS Siam · Exit 2 concourse',
     distanceKm: 0.4,
@@ -160,7 +160,7 @@ export const INITIAL_KIOSKS = [
   },
   {
     id: 'k02',
-    code: 'Kiosk #02',
+    code: 'Machine #02',
     name: 'CentralWorld',
     address: 'Level 1 · Groove zone',
     distanceKm: 0.9,
@@ -181,7 +181,7 @@ export const INITIAL_KIOSKS = [
   },
   {
     id: 'k07',
-    code: 'Kiosk #07',
+    code: 'Machine #07',
     name: 'University Makerspace',
     address: 'Chula Engineering · Bldg 3, G/F',
     distanceKm: 1.1,
@@ -202,7 +202,7 @@ export const INITIAL_KIOSKS = [
   },
   {
     id: 'k11',
-    code: 'Kiosk #11',
+    code: 'Machine #11',
     name: 'Samyan Mitrtown',
     address: 'B1 · Food hall entrance',
     distanceKm: 1.6,
@@ -223,7 +223,7 @@ export const INITIAL_KIOSKS = [
   },
   {
     id: 'k09',
-    code: 'Kiosk #09',
+    code: 'Machine #09',
     name: 'Lumpini Park Gate',
     address: 'Rama IV gate · near fountain',
     distanceKm: 2.3,

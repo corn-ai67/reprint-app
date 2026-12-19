@@ -5,7 +5,7 @@ import { cx } from '../lib/format'
 const TABS = [
   { id: 'wallet', label: 'Wallet', Icon: Wallet },
   { id: 'create', label: 'Create', Icon: Box },
-  { id: 'kiosks', label: 'Kiosks', Icon: MapPin },
+  { id: 'kiosks', label: 'Machines', Icon: MapPin },
   { id: 'prints', label: 'My Prints', Icon: Printer },
 ]
 

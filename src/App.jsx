@@ -49,14 +49,14 @@ function MainApp() {
           <div>
             <div className="flex items-center gap-2">
               <span className="font-display text-lg font-bold tracking-tight text-white">
-                RePrint <span className="text-gradient">App</span>
+                Super <span className="text-gradient">Recycle</span>
               </span>
               <span className="hidden rounded-full border border-eco/30 bg-eco/10 px-2 py-0.5 font-mono text-[9px] font-bold tracking-wider text-eco sm:inline-flex">
                 INTERACTIVE PROTOTYPE
               </span>
             </div>
             <span className="-mt-0.5 block text-[11px] text-mist-400">
-              Bottle-to-3D-Print Reverse Vending Ecosystem
+              A Bottle to 3D Recycling Plastic Printing Machine
             </span>
           </div>
         </div>
@@ -64,7 +64,7 @@ function MainApp() {
         <div className="flex items-center gap-3">
           <div className="hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-[11px] text-mist-300 md:flex">
             <span className="size-1.5 rounded-full bg-eco animate-ping" />
-            <span>Bangkok Network · 5 Kiosks Live</span>
+            <span>Bangkok Network · 5 Machines Live</span>
           </div>
 
           <button
@@ -97,7 +97,7 @@ function MainApp() {
               </h1>
 
               <p className="text-[14px] leading-relaxed text-mist-300">
-                The <strong className="font-semibold text-white">RePrint</strong> companion app connects reverse vending micro-factories directly to your pocket. Deposit plastic bottles to earn instant rPET credits (<span className="font-mono text-eco">1g = 1 pt = ฿0.20</span>), slice custom <span className="font-mono text-mist-100">.STL</span> models or choose ready-made designs, and collect prints contact-free from smart lockers.
+                The <strong className="font-semibold text-white">Super Recycle</strong> companion app connects bottle-to-3D recycling plastic printing machines directly to your pocket. Deposit plastic bottles to earn instant rPET credits (<span className="font-mono text-eco">1g = 1 pt = ฿0.20</span>), slice custom <span className="font-mono text-mist-100">.STL</span> models or choose ready-made designs, and collect prints contact-free from smart lockers.
               </p>
             </div>
 
@@ -110,7 +110,7 @@ function MainApp() {
                 </div>
                 <p className="text-[12px] font-semibold text-white">Deposit</p>
                 <p className="mt-0.5 text-[10.5px] leading-snug text-mist-400">
-                  Scan kiosk QR &amp; earn rPET points
+                  Scan machine QR &amp; earn rPET points
                 </p>
               </div>
 
@@ -144,7 +144,7 @@ function MainApp() {
                   <Globe className="size-3.5 text-volt" /> Bangkok Live Fleet IoT
                 </span>
                 <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-eco">
-                  <span className="size-1.5 rounded-full bg-eco animate-ping" /> 5 Kiosks Live
+                  <span className="size-1.5 rounded-full bg-eco animate-ping" /> 5 Machines Live
                 </span>
               </div>
 
@@ -241,7 +241,7 @@ function MainApp() {
                     <span className="grid size-5 shrink-0 place-items-center rounded-full bg-eco/20 text-[10px] font-bold text-eco">
                       3
                     </span>
-                    <span>Inspect live Bangkok kiosks &amp; printer telemetry</span>
+                    <span>Inspect live Bangkok machines &amp; printer telemetry</span>
                   </span>
                   <ArrowRight className="size-3.5 text-mist-400" />
                 </button>

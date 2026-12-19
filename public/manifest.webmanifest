@@ -1,6 +1,6 @@
 {
-  "name": "RePrint — Bottle-to-3D-Print",
-  "short_name": "RePrint",
+  "name": "Super Recycle - A Bottle to 3D Recycling Plastic Printing Machine",
+  "short_name": "Super Recycle",
   "description": "Deposit PET bottles, earn rPET points, order 3D prints, and unlock smart pickup lockers.",
   "start_url": "./",
   "display": "standalone",

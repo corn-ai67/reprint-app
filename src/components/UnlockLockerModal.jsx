@@ -77,7 +77,7 @@ export default function UnlockLockerModal() {
                 className="locker-door absolute inset-0 flex flex-col items-center justify-between rounded-2xl border-2 border-eco/40 bg-gradient-to-br from-ink-800 to-ink-900 p-3 shadow-xl"
               >
                 <div className="flex w-full items-center justify-between text-mist-400">
-                  <span className="font-mono text-[10px] font-bold">REPRINT</span>
+                  <span className="font-mono text-[10px] font-bold">SUPER RECYCLE</span>
                   <Radio className="size-3 text-volt" />
                 </div>
                 <div className="text-center">
@@ -94,7 +94,7 @@ export default function UnlockLockerModal() {
           {/* Dynamic Optical QR Code */}
           <div className="rounded-3xl border border-white/[0.08] bg-ink-850 p-4 text-center space-y-3">
             <span className="text-[11px] font-semibold uppercase tracking-wider text-mist-400">
-              Hold to Kiosk Optical Scanner
+              Hold to Machine Optical Scanner
             </span>
             <div className="mx-auto grid size-44 place-items-center rounded-2xl bg-white p-3 shadow-lg">
               <QRCodeSVG

@@ -158,7 +158,7 @@ export default function WalletScreen() {
           <div className="relative grid size-10 place-items-center rounded-2xl bg-ink-950/90">
             <QrCode className="size-5 text-eco" />
           </div>
-          <p className="relative mt-3 font-display text-[14.5px] font-bold leading-tight">Scan Kiosk QR</p>
+          <p className="relative mt-3 font-display text-[14.5px] font-bold leading-tight">Scan Machine QR</p>
           <p className="relative text-[11.5px] font-medium text-ink-950/70">to Deposit Bottles</p>
         </button>
         <button
@@ -185,7 +185,7 @@ export default function WalletScreen() {
             </p>
           </div>
           <button onClick={() => setTab('kiosks')} className="flex items-center gap-0.5 text-[11.5px] font-semibold text-volt hover:text-white">
-            Nearest kiosk <ChevronRight className="size-3.5" />
+            Nearest machine <ChevronRight className="size-3.5" />
           </button>
         </div>
         <div className="mt-4 flex h-20 items-end gap-2">

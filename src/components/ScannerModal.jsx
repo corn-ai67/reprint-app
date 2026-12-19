@@ -100,7 +100,7 @@ export default function ScannerModal() {
             <button onClick={closeModal} aria-label="Close scanner" className="grid size-10 place-items-center rounded-full bg-black/50 text-white backdrop-blur">
               <X className="size-5" />
             </button>
-            <span className="rounded-full bg-black/50 px-3 py-1.5 text-[12px] font-semibold text-white backdrop-blur">Scan Kiosk QR</span>
+            <span className="rounded-full bg-black/50 px-3 py-1.5 text-[12px] font-semibold text-white backdrop-blur">Scan Machine QR</span>
             <button aria-label="Toggle flashlight" className="grid size-10 place-items-center rounded-full bg-black/50 text-white backdrop-blur">
               <Flashlight className="size-[18px]" />
             </button>
@@ -132,8 +132,8 @@ export default function ScannerModal() {
           <div className="absolute inset-x-0 bottom-[60px] px-6 text-center">
             {phase === 'scanning' && (
               <>
-                <p className="font-display text-[17px] font-semibold text-white">Point at the QR on the kiosk screen</p>
-                <p className="mt-1 text-[12.5px] text-mist-300">Found on every RePrint machine above the bottle intake port</p>
+                <p className="font-display text-[17px] font-semibold text-white">Point at the QR on the machine screen</p>
+                <p className="mt-1 text-[12.5px] text-mist-300">Found on every Super Recycle machine above the bottle intake port</p>
                 <button
                   id="btn-simulate-scan"
                   onClick={() => setPhase('detected')}
@@ -150,7 +150,7 @@ export default function ScannerModal() {
                     {phase === 'connecting' ? <Loader2 className="size-5 animate-spin text-eco" /> : <CheckCircle2 className="size-5 text-eco" />}
                   </div>
                   <div className="min-w-0">
-                    <p className="text-[11px] font-semibold uppercase tracking-wider text-eco">{phase === 'connecting' ? 'Pairing securely…' : 'Kiosk found'}</p>
+                    <p className="text-[11px] font-semibold uppercase tracking-wider text-eco">{phase === 'connecting' ? 'Pairing securely…' : 'Machine found'}</p>
                     <p className="truncate font-display text-[15px] font-semibold text-white">
                       {kiosk.code} · {kiosk.name}
                     </p>

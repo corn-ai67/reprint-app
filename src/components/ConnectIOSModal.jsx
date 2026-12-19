@@ -169,7 +169,7 @@ export default function ConnectIOSModal({ isOpen, onClose }) {
                 <Layers className="size-5 text-amber-400 shrink-0" />
                 <div>
                   <strong className="text-white block">Step 3: Launch from your Home Screen</strong>
-                  <span className="text-mist-400">Tap the new <strong>RePrint</strong> icon on your home screen to enjoy the standalone native app!</span>
+                  <span className="text-mist-400">Tap the new <strong>Super Recycle</strong> icon on your home screen to enjoy the standalone native app!</span>
                 </div>
               </div>
             </div>

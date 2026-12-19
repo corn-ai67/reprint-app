@@ -81,7 +81,7 @@ export default function OrderPrintModal() {
       open={open}
       onClose={handleClose}
       title={step === 'confirmed' ? undefined : 'Confirm Print Job'}
-      subtitle={step === 'confirmed' ? undefined : 'Select kiosk and submit to the printer farm'}
+      subtitle={step === 'confirmed' ? undefined : 'Select machine and submit to the printer farm'}
     >
       {step === 'review' && (
         <div className="space-y-4 pt-1">
@@ -117,7 +117,7 @@ export default function OrderPrintModal() {
           {/* Kiosk Selection */}
           <div className="space-y-2">
             <div className="flex items-center justify-between text-[12px]">
-              <span className="font-semibold text-mist-300">Select Production Kiosk</span>
+              <span className="font-semibold text-mist-300">Select Printing Machine</span>
               <span className="text-[11px] text-mist-400">Closest with active slots</span>
             </div>
             <div className="space-y-2 max-h-48 overflow-y-auto no-scrollbar pr-0.5">
@@ -224,7 +224,7 @@ export default function OrderPrintModal() {
           {!hasEnoughStock && (
             <div className="flex items-center gap-2 rounded-xl border border-amber-400/30 bg-amber-400/10 p-2.5 text-[11.5px] text-amber-300">
               <AlertCircle className="size-4 shrink-0" />
-              <span>This kiosk has low stock for {COLORS[selectedColor]?.name}. An automatic spool swap may cause slight delay.</span>
+              <span>This machine has low stock for {COLORS[selectedColor]?.name}. An automatic spool swap may cause slight delay.</span>
             </div>
           )}
 

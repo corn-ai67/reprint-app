@@ -109,13 +109,13 @@ function makeInitialState() {
   ]
 
   const activity = [
-    { id: uid('a'), type: 'deposit', title: 'Deposited 6 bottles', sub: 'Kiosk #04 · Siam Square Station', pts: +132, time: now - 38 * MIN },
+    { id: uid('a'), type: 'deposit', title: 'Deposited 6 bottles', sub: 'Machine #04 · Siam Square Station', pts: +132, time: now - 38 * MIN },
     { id: uid('a'), type: 'ready', title: 'Print completed', sub: 'Minimalist Phone Stand · Locker B2', pts: 0, time: now - 73 * MIN },
-    { id: uid('a'), type: 'order', title: 'Ordered Geometric Planter', sub: 'Kiosk #02 · CentralWorld · Printer 1', pts: -120, time: now - 125 * MIN },
-    { id: uid('a'), type: 'order', title: 'Ordered Minimalist Phone Stand', sub: 'Kiosk #04 · Siam Square Station', pts: -25, time: now - 140 * MIN },
+    { id: uid('a'), type: 'order', title: 'Ordered Geometric Planter', sub: 'Machine #02 · CentralWorld · Printer 1', pts: -120, time: now - 125 * MIN },
+    { id: uid('a'), type: 'order', title: 'Ordered Minimalist Phone Stand', sub: 'Machine #04 · Siam Square Station', pts: -25, time: now - 140 * MIN },
     { id: uid('a'), type: 'cashout', title: 'Cashed out to PromptPay', sub: 'Ref RP-88213 · ฿20.00', pts: -100, time: now - 26 * 60 * MIN },
-    { id: uid('a'), type: 'deposit', title: 'Deposited 12 bottles', sub: 'Kiosk #07 · University Makerspace', pts: +261, time: now - 29 * 60 * MIN },
-    { id: uid('a'), type: 'pickup', title: 'Picked up Cable Organizer', sub: 'Kiosk #07 · Locker A4', pts: 0, time: now - 2 * 24 * 60 * MIN + 95 * MIN },
+    { id: uid('a'), type: 'deposit', title: 'Deposited 12 bottles', sub: 'Machine #07 · University Makerspace', pts: +261, time: now - 29 * 60 * MIN },
+    { id: uid('a'), type: 'pickup', title: 'Picked up Cable Organizer', sub: 'Machine #07 · Locker A4', pts: 0, time: now - 2 * 24 * 60 * MIN + 95 * MIN },
   ]
 
   return {

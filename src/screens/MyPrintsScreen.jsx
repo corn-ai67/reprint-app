@@ -159,7 +159,7 @@ export default function MyPrintsScreen() {
                 <h3 className="font-display text-[17px] font-semibold text-white mt-0.5">{activeOrder.name}</h3>
                 <p className="text-[11.5px] text-mist-400 flex items-center gap-1 mt-0.5">
                   <MapPin className="size-3" />
-                  {activeKiosk ? `${activeKiosk.code} · ${activeKiosk.name}` : 'Local Kiosk'}
+                  {activeKiosk ? `${activeKiosk.code} · ${activeKiosk.name}` : 'Local Machine'}
                 </p>
               </div>
 

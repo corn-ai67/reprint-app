@@ -387,7 +387,7 @@ export default function CreateScreen() {
                   Size: {Math.round(estimate.size[0])} × {Math.round(estimate.size[1])} × {Math.round(estimate.size[2])} mm
                 </span>
                 <span className={estimate.fits ? 'text-eco' : 'text-rose-400'}>
-                  {estimate.fits ? '✓ Fits Kiosk Build Plate' : '⚠ Exceeds 180mm volume'}
+                  {estimate.fits ? '✓ Fits Machine Build Plate' : '⚠ Exceeds 180mm volume'}
                 </span>
               </div>
             </div>
@@ -410,7 +410,7 @@ export default function CreateScreen() {
               })
             }
           >
-            Send Custom .STL to Kiosk · {estimate?.grams || 35} Pts
+            Send Custom .STL to Machine · {estimate?.grams || 35} Pts
           </PrimaryButton>
         </div>
       )}
